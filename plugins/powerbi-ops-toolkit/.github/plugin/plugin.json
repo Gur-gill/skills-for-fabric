@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema",
+  "name": "powerbi-ops-toolkit",
+  "description": "Power BI / PBIP development assistant specialized for inventory, warehouse, 3PL, shipping/receiving, and operational executive dashboards - project auditing, semantic modeling, DAX, Power Query, report authoring, theming, performance, and TMDL/DAX validation.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": "https://github.com/microsoft/skills-for-fabric",
+  "keywords": [
+    "fabric",
+    "microsoft-fabric",
+    "powerbi",
+    "pbip",
+    "pbir",
+    "semantic-model",
+    "dax",
+    "power-query",
+    "warehouse",
+    "logistics",
+    "inventory",
+    "3pl",
+    "operations",
+    "executive-dashboard"
+  ],
+  "skills": [
+    "./skills/check-updates",
+    "./skills/semantic-model-authoring",
+    "./skills/powerbi-report-planning",
+    "./skills/powerbi-report-design",
+    "./skills/powerbi-report-authoring",
+    "./skills/powerbi-report-management",
+    "./skills/powerbi-project-audit",
+    "./skills/powerbi-power-query",
+    "./skills/powerbi-dax-development",
+    "./skills/powerbi-data-modeling",
+    "./skills/powerbi-theme-and-layout",
+    "./skills/powerbi-performance",
+    "./skills/powerbi-validation",
+    "./skills/powerbi-warehouse-ops-patterns",
+    "./skills/powerbi-project-orchestrator"
+  ],
+  "agents": [],
+  "mcpServers": {
+    "powerbi-modeling-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@microsoft/powerbi-modeling-mcp@latest",
+        "--start"
+      ],
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}
